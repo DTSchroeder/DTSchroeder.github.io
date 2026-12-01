@@ -15,6 +15,8 @@ description: "Daniel Thilo Schroeder's December 1, 2026 workshop with journalist
 
 **December 1, 2026, 10:00 to 12:00** · Science and Technology Park, Podgorica, Montenegro
 
+[Download the workshop slides: *From Botnets to AI Swarms* (PDF, 39 slides)](https://files.danielthiloschroeder.org/2026-12-01-wb3c-podgorica/slides-v1.pdf)
+
 I am contributing to this Western Balkans Cyber Capacity Centre workshop on behalf of SINTEF Digital. Journalists and civil society participants practise checking sources in a simulated information operation and deciding which claims they can report with confidence.
 
 [Official event page and programme (WB3C)](https://wb3c.org/event/205/disinformation-and-foreign-information-manipulation-and-interference-capacity-building-workshops)
