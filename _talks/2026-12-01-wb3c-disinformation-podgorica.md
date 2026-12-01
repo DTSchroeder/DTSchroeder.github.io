@@ -1,6 +1,7 @@
 ---
 title: "Verification of an AI-Amplified Information Operation"
 collection: talks
+timeline_id: wb3c-podgorica-verification
 type: "Workshop"
 role: "Workshop contributor"
 permalink: /talks/2026-12-01-wb3c-disinformation-podgorica

@@ -1,6 +1,7 @@
 ---
 title: "The Messenger (not the Medium) Is the Message? Uncovering Journalists' Perceptions of Digital Disinformation in Conflict Countries"
 collection: publications
+timeline_precision: year
 permalink: /publication/2026-01-07-messenger-not-medium-38
 date: 2026-01-07
 venue: 'Journalism Studies'

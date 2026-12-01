@@ -1,6 +1,7 @@
 ---
 title: "Beyond Information: Online Participatory Culture and Information Disorder"
 collection: publications
+timeline_precision: year
 permalink: /publication/2025-01-06-beyond-information-37
 date: 2025-01-06
 venue: 'Companion Publication of the 2025 Conference on Computer-Supported Cooperative Work and Social Computing'

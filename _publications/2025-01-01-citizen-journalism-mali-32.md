@@ -1,6 +1,7 @@
 ---
 title: "\"Aren't we all journalists?\" Citizen journalism, disinformation and the weaponization of social media in conflict torn Mali"
 collection: publications
+timeline_precision: year
 permalink: /publication/2025-01-01-citizen-journalism-mali-32
 date: 2025-01-01
 venue: 'Journalism'

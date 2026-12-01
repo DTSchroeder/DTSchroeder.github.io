@@ -1,6 +1,7 @@
 ---
 title: "How Malicious AI Swarms Can Threaten Democracy"
 collection: publications
+timeline_precision: year
 permalink: /publication/2025-01-02-malicious-ai-swarms-33
 date: 2025-01-02
 venue: 'OSF Preprints'

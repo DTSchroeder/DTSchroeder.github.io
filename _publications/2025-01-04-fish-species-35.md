@@ -1,6 +1,7 @@
 ---
 title: "Ensemble-Based Fish Species Recognition in Challenging Underwater Environments"
 collection: publications
+timeline_precision: year
 permalink: /publication/2025-01-04-fish-species-35
 date: 2025-01-04
 venue: 'OCEANS 2025 Brest'

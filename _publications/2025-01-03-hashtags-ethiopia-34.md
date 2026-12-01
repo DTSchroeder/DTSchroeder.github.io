@@ -1,6 +1,7 @@
 ---
 title: "Hashtags, Hatetags and social media campaigns in Ethiopia's Tigray conflict"
 collection: publications
+timeline_precision: year
 permalink: /publication/2025-01-03-hashtags-ethiopia-34
 date: 2025-01-03
 venue: 'Information, Communication & Society'
