@@ -9,9 +9,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a Research Scientist in the [Smart Data group at SINTEF](https://www.sintef.no/en/digital/departments/department-of-sustainable-communication-technologies/smart-data-research-group/), based in Oslo. I study information integrity and build methods for working with large, connected datasets.
+I'm a research scientist in the [Smart Data group at SINTEF](https://www.sintef.no/en/digital/departments/department-of-sustainable-communication-technologies/smart-data-research-group/) in Oslo. I study how coordinated AI agents can make a campaign look like many people independently reaching the same opinion. I use simulations to measure how that apparent consensus spreads and to test possible defenses.
 
-My recent work asks how coordinated AI systems could manipulate public debate, and how we can simulate these campaigns to understand the risks and test possible defenses. I also work on scalable graph computing and data infrastructure for marine and environmental research.
+Jonas R. Kunst and I co-led the 2026 *Science* paper ["How malicious AI swarms can threaten democracy"](https://doi.org/10.1126/science.adz1697). I also co-authored the paper introducing [IO Factory](https://arxiv.org/abs/2608.10920), a framework for simulating AI-enabled influence campaigns at scale. Alongside this work, I study trustworthy AI, scalable graph computing, and data infrastructure for marine and environmental research.
 
 ## Selected Work
 
