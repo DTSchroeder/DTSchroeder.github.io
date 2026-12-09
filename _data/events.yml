@@ -1,4 +1,14 @@
 # Events without a dedicated talk page. Other events come from the talks collection.
+- id: nobel-week-dialogue-stockholm-2026
+  title: "Life with AI: Making the invisible visible"
+  date: "2026-12-09"
+  venue: "Nobel Week Dialogue"
+  location: "Stockholm, Sweden"
+  role: "Presented by co-author Meeyoung (Mia) Cha"
+  category: conference
+  url: "https://www.youtube.com/live/H52W8bzO40o?t=9694"
+  summary: "Mia discussed how malicious AI swarms can create the appearance of public consensus and showed how our IO Factory framework simulates coordinated influence campaigns."
+
 - id: csh-vienna-2026
   title: "From Fear to Forecast: Understanding AI Swarms"
   date: "2026-10-05"

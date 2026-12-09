@@ -11,6 +11,8 @@ Malicious AI swarms pose emergent threats to democracy by manufacturing fake pub
 
 [Preprint on arXiv](https://arxiv.org/abs/2506.06299)
 
+At the 2026 Nobel Week Dialogue in Stockholm, co-author Meeyoung (Mia) Cha discussed how AI swarms could manufacture apparent public consensus. [Watch her presentation (2:41:34)](https://www.youtube.com/live/H52W8bzO40o?t=9694).
+
 ## Bibtex
 
 ```
