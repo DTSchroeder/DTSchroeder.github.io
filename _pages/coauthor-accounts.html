@@ -1,0 +1,15 @@
+---
+layout: archive
+title: "Co-author social accounts"
+permalink: /coauthors/accounts/
+author_profile: true
+---
+<link rel="stylesheet" href="{{ '/assets/css/coauthors.css' | relative_url }}?v=2">
+<section class="co-directory">
+  {% include coauthor-nav.html active="accounts" %}
+  <nav class="co-jump" aria-label="Platforms">{% for g in site.data.coauthor_views.accounts %}<a href="#{{ g.label | slugify }}">{{ g.label | escape }} ({{ g.entries.size }})</a> {% endfor %}</nav>
+  {% for g in site.data.coauthor_views.accounts %}
+    <h2 id="{{ g.label | slugify }}">{{ g.label | escape }}</h2>
+    <ul class="co-accounts">{% for entry in g.entries %}<li><a href="{{ '/coauthors/' | relative_url }}{{ entry.id }}/">{{ entry.name | escape }}</a> <a class="co-handle" href="{{ entry.url | escape }}" rel="noreferrer">{{ entry.url | remove: 'https://' | remove: 'www.' | escape }}</a></li>{% endfor %}</ul>
+  {% endfor %}
+</section>

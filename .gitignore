@@ -1,3 +1,5 @@
 _site/
+_data/coauthor_views.json
+_pages/generated-coauthors/
 
 .DS_Store
