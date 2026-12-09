@@ -1,0 +1,24 @@
+---
+layout: archive
+title: "Research co-authors"
+permalink: /coauthors/
+author_profile: true
+description: "Daniel Thilo Schroeder's co-authored publications, with sourced links to author biographies, professional profiles, and public posts about the papers."
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/coauthors.css' | relative_url }}">
+<section class="co-directory" data-directory="{{ '/coauthors/directory.json' | relative_url }}">
+  <p>Researchers I have published with, linked to our shared papers. Wikipedia links are biographies, not editing accounts. An unlisted profile means I haven’t confirmed a match.</p>
+  <div class="co-controls" hidden>
+    <label>Name or paper<input type="search" id="co-query" placeholder="Search the directory"></label>
+    <label>Publication<select id="co-paper"><option value="">All publications</option></select></label>
+    <label>Links<select id="co-type">
+      <option value="">All researchers</option><option value="wikipedia">Wikipedia biographies</option>
+      <option value="social">Social profiles</option><option value="post">Posts about a paper</option>
+    </select></label>
+  </div>
+  <p id="co-count" role="status"></p>
+  <div id="co-results"></div>
+  <footer><a href="{{ '/coauthors/directory.json' | relative_url }}">Public directory (JSON)</a> · <a href="{{ '/publications/' | relative_url }}">Publications</a> · <a href="{{ '/media/#for-media' | relative_url }}">Suggest a correction</a></footer>
+</section>
+<script defer src="{{ '/assets/js/coauthors.js' | relative_url }}"></script>

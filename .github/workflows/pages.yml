@@ -45,6 +45,9 @@ jobs:
       - name: Export published research records
         run: bundle _2.3.27_ exec ruby _scripts/research_feed.rb _site
 
+      - name: Validate public co-author directory
+        run: node _scripts/check-coauthor-directory.mjs _site/coauthors/directory.json
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

@@ -1,0 +1,15 @@
+.co-directory { max-width: 56rem; }
+.co-controls:not([hidden]) { display: grid; grid-template-columns: 1fr 1fr; gap: .55rem 1rem; }
+.co-controls label { display: grid; gap: .2rem; min-width: 0; font-size: .82rem; font-weight: 600; }
+.co-controls label:first-child { grid-column: 1 / -1; }
+.co-controls input, .co-controls select { box-sizing: border-box; width: 100%; min-width: 0; margin: 0; padding: .45rem; border: 1px solid #84918e; border-radius: 3px; background: white; color: #283431; font: inherit; font-weight: 400; }
+.co-directory #co-count, .co-directory footer { margin: 1rem 0; font-size: .85rem; }
+.co-entry { border-top: 1px solid #d9dedc; padding: .5rem 0; }
+.co-entry summary { cursor: pointer; line-height: 1.5; }
+.co-entry summary small { color: #515e59; margin-inline-start: .65rem; }
+.co-entry .co-content { padding: .3rem 0 .45rem 1.1rem; }
+.co-entry h2 { font-size: .9rem; margin: .6rem 0 .25rem; }
+.co-entry ul { margin: 0; padding-left: 1.25rem; }
+.co-entry li { font-size: .88rem; margin: .2rem 0; overflow-wrap: anywhere; }
+.co-entry .co-source { margin-left: .5rem; font-size: .77rem; }
+@media (max-width: 38rem) { .co-controls:not([hidden]) { grid-template-columns: minmax(0,1fr); } }
