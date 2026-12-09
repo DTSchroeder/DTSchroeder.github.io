@@ -18,6 +18,7 @@ data.fetch("people").each do |p|
   raise "Missing index link: #{id}" unless paths.include?("/coauthors/#{id}/")
   doc = html.call(id)
   raise "Incorrect heading: #{id}" unless doc.at_css("h1")&.text&.strip == p.fetch("name")
+  raise "Site owner's sidebar on collaborator profile: #{id}" if doc.at_css("#main .sidebar")
   links = hrefs.call(doc, ".co-person a")
   pubs = hrefs.call(doc, ".co-works a")
   raise "Shared publication mismatch: #{id}" unless pubs == p.fetch("papers").map { |key| works.fetch(key) }.to_set

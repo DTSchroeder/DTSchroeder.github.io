@@ -26,7 +26,7 @@ for (const name of readdirSync(dir)) {
   if (/^[a-z0-9-]+\.html$/.test(name) && !views.people[name.slice(0,-5)]) unlinkSync(dir + "/" + name);
 }
 for (const p of people) {
-  writeFileSync(dir + "/" + p.id + ".html", ["---", "layout: coauthor", "author_profile: true",
+  writeFileSync(dir + "/" + p.id + ".html", ["---", "layout: coauthor", "author_profile: false",
     "title: " + JSON.stringify(p.name), "permalink: /coauthors/" + p.id + "/", "person_id: " + p.id,
     "description: " + JSON.stringify("Publications with Daniel Thilo Schroeder and public profiles for " + p.name + "."), "---", ""].join("\n"));
 }

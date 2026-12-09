@@ -5,7 +5,7 @@ layout: archive
 <link rel="stylesheet" href="{{ '/assets/css/coauthors.css' | relative_url }}?v=2">
 <article class="co-directory co-person">
   {% include coauthor-nav.html %}
-  <h2>Shared publications <small>{{ person.publications.size }}</small></h2>
+  <h2>Publications with Daniel Thilo Schroeder <small>{{ person.publications.size }}</small></h2>
   <ul class="co-works">{% for w in person.publications %}<li><span>{{ w.year }}</span> <a href="{{ w.url | escape }}">{{ w.title | escape }}</a></li>{% endfor %}</ul>
   <h2 id="social">Social accounts</h2>
   {% if person.social.size > 0 %}{% include coauthor-links.html links=person.social show_handle="yes" %}{% else %}<p>No public account verified yet.</p>{% endif %}
