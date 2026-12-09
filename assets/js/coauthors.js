@@ -38,7 +38,13 @@
     if (row && !row.contains(e.relatedTarget)) row.classList.remove("co-dismissed");
   });
   document.addEventListener("keydown", e => {
-    if (e.key === "Escape") results.querySelectorAll(".co-row:hover, .co-row:focus-within").forEach(row => row.classList.add("co-dismissed"));
+    if (e.key !== "Escape") return;
+    const showing = [...results.querySelectorAll(".co-row:hover, .co-row:focus-within")]
+      .filter(row => row.querySelector(".co-peek").getClientRects().length);
+    if (showing.length) {
+      e.preventDefault();
+      showing.forEach(row => row.classList.add("co-dismissed"));
+    }
   });
   document.querySelector(".co-controls").hidden = false;
   render();
