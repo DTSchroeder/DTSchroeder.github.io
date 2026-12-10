@@ -37,9 +37,6 @@ jobs:
           bundle _2.3.27_ lock --add-platform x86_64-linux
           bundle _2.3.27_ install --jobs 4 --retry 3
 
-      - name: Prepare public co-author pages
-        run: node _scripts/prepare-coauthors.mjs
-
       - name: Build with Jekyll
         run: bundle _2.3.27_ exec jekyll build
         env:
@@ -48,10 +45,13 @@ jobs:
       - name: Export published research records
         run: bundle _2.3.27_ exec ruby _scripts/research_feed.rb _site
 
-      - name: Validate public co-author directory
+      - name: Keep workspace directories out of Pages
         run: |
-          node _scripts/check-coauthor-directory.mjs _site/coauthors/directory.json
-          bundle _2.3.27_ exec ruby _scripts/check-coauthor-pages.rb _site
+          test ! -e _site/coauthors
+          test ! -e _site/people
+          test ! -e _site/coauthors.html
+          test ! -e _site/people.html
+          if grep -Fq '/coauthors/' _site/sitemap.xml _site/research-records.json; then exit 1; fi
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

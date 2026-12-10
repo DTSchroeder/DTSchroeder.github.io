@@ -13,8 +13,6 @@ The panel judged 29 of 41 threats likely to materialize at scale within two year
 
 [Read the preprint on arXiv](https://arxiv.org/abs/2612.12012) · [Download the PDF](https://arxiv.org/pdf/2612.12012)
 
-[Public profiles for my co-authors on this paper]({{ '/coauthors/?paper=p48' | relative_url }})
-
 ## BibTeX
 
 ```bibtex

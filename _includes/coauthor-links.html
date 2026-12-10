@@ -1,5 +1,0 @@
-<ul class="co-links">
-  {% for link in include.links %}
-    <li><a href="{{ link.url | escape }}" rel="noreferrer">{{ link.label | escape }}{% if include.show_handle %}: {{ link.url | split: '/' | last | escape }}{% endif %}</a>{% if link.source != link.url %} <a class="co-source" href="{{ link.source | escape }}" rel="noreferrer" aria-label="Source for {{ link.label | escape }}">Source</a>{% endif %}</li>
-  {% endfor %}
-</ul>
