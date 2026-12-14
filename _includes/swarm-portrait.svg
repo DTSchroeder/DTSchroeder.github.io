@@ -1,0 +1,60 @@
+<svg class="portrait" viewBox="0 0 620 540" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="profile" d="M77 476 C129 444 144 414 142 380 C140 341 99 307 81 261
+      C48 171 97 64 203 55 C286 48 349 99 354 176
+      C356 192 367 199 361 210 Q354 222 363 236 L389 271
+      Q396 283 382 286 L365 289 Q358 291 361 302
+      L365 312 Q366 320 353 324 Q366 332 354 341
+      Q346 347 352 360 C360 390 332 397 295 390
+      C264 384 252 408 261 440 Q267 461 289 476Z"/>
+    <pattern id="fine" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <circle r="1.2" cx="3" cy="3" fill="currentColor"/>
+    </pattern>
+    <pattern id="coarse" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <circle r="2.7" cx="3.5" cy="3.5" fill="currentColor"/>
+    </pattern>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <circle r="1.1" cx="3" cy="3" fill="var(--paper)"/>
+    </pattern>
+    <linearGradient id="fade" x2="1" y2=".35">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="dissolve"><rect width="620" height="540" fill="url(#fade)"/></mask>
+    <clipPath id="front"><use href="#profile" x="157"/></clipPath>
+    <g id="network" stroke-width="1.3">
+      <g fill="none">
+        <path d="M51 233 Q74 105 170 92 T411 200 Q472 286 567 352
+          M74 372 Q215 373 297 280 T411 200 Q509 171 583 105
+          M130 308 Q239 301 258 179 T419 64
+          M170 92 Q252 123 297 280 T437 429
+          M327 508 Q379 377 297 280 T122 196 Q62 187 40 154
+          M79 120 Q158 268 297 280 T512 148
+          M130 308 Q222 467 372 343 T562 205
+          M258 179 Q320 88 512 148 M122 196 Q118 287 215 414"/>
+        <ellipse cx="314" cy="251" rx="286" ry="110" transform="rotate(-33 314 251)"/>
+        <ellipse cx="315" cy="249" rx="278" ry="92" transform="rotate(27 315 249)"/>
+      </g>
+      <circle cx="170" cy="92" r="7"/><circle cx="258" cy="179" r="6"/>
+      <circle cx="297" cy="280" r="9"/><circle cx="411" cy="200" r="8"/>
+      <circle cx="372" cy="343" r="6"/><circle cx="130" cy="308" r="7"/>
+      <circle cx="122" cy="196" r="4"/><circle cx="215" cy="414" r="4"/>
+      <circle cx="512" cy="148" r="5"/><circle cx="51" cy="233" r="4"/>
+      <circle cx="437" cy="429" r="4"/><circle cx="567" cy="352" r="5"/>
+      <circle cx="74" cy="372" r="5"/><circle cx="583" cy="105" r="4"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-width=".85" opacity=".4">
+    <circle cx="312" cy="265" r="246" stroke-dasharray="2 6"/>
+    <circle cx="312" cy="265" r="217"/>
+  </g>
+  <use href="#profile" fill="url(#fine)"/>
+  <use href="#profile" x="78" fill="var(--paper)"/>
+  <use href="#profile" x="78" fill="url(#coarse)"/>
+  <use href="#network" stroke="currentColor" fill="currentColor" opacity=".7"/>
+  <g clip-path="url(#front)">
+    <rect width="620" height="540" fill="currentColor"/>
+    <rect width="620" height="540" fill="url(#dots)" mask="url(#dissolve)"/>
+    <use href="#network" stroke="var(--paper)" fill="var(--paper)"/>
+  </g>
+</svg>

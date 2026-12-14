@@ -8,7 +8,7 @@ sitemap: false
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 {% assign image_documents = site.pages | concat: site.talks | concat: site.publications | concat: site.supervisions %}
 {% for document in image_documents %}
-{% if document.images %}
+{% if document.images and document.unlisted != true %}
   <url>
     <loc>{{ site.url }}{{ site.baseurl }}{{ document.url }}</loc>
 {% for image in document.images %}

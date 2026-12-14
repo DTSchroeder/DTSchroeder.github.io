@@ -1,0 +1,69 @@
+---
+layout: none
+permalink: /watch/ai-swarms/
+title: "Fake crowds, real harm: how AI swarms threaten democracy"
+sitemap: false
+unlisted: true
+analytics: false
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>{{ page.title | escape }} — {{ site.title | escape }}</title>
+  <link rel="icon" href="{{ '/images/favicon-32x32.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/swarm-talk.css' | relative_url }}">
+</head>
+<body>
+  <header id="top">
+    <div class="byline">
+      <img src="{{ '/images/daniel_thilo_schroeder.png' | relative_url }}" width="52" height="52" alt="">
+      <div>
+        <strong>Daniel Thilo Schroeder</strong>
+        <span>Research scientist at SINTEF</span>
+      </div>
+    </div>
+    <a href="#research">The research <span aria-hidden="true">↓</span></a>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="talk">
+      <div>
+        <p class="kicker">Research talk <span aria-hidden="true">/</span> May 2026</p>
+        <h1 id="talk">Fake crowds,<br><em>real harm.</em></h1>
+        <p class="subtitle">How AI swarms threaten democracy</p>
+        <p class="lead">When a hundred accounts agree, how many people are behind them? In my talk, I explore how AI agents working together could change what we think others believe.</p>
+        <a class="watch" id="watch-talk" href="https://www.youtube.com/watch?v=it0KsB2mBb0">
+          <svg viewBox="0 0 16 18" width="14" height="16" aria-hidden="true"><path d="M1 1v16l14-8Z" fill="currentColor"/></svg>
+          Watch the talk on YouTube
+        </a>
+      </div>
+      {% include swarm-portrait.svg %}
+    </section>
+
+    <section id="research" aria-labelledby="question">
+      <div>
+        <p class="kicker">The research</p>
+        <h2 id="question">How do you fake a consensus?</h2>
+      </div>
+      <div class="story">
+        <p>Imagine a debate about closing a local library. A parent writes about the cost of keeping it open. A student says they study online. A third account shares a photo of empty desks. You might conclude that even regular readers support the closure.</p>
+        <p>Now imagine that one group directed all three accounts. The photo could be genuine. What misleads you is the impression that three people reached the same conclusion independently.</p>
+        <p>In our paper in <cite>Science</cite>, my colleagues and I examine how AI swarms could create that impression at scale. One question for researchers is whether the same accounts repeatedly act together across otherwise unrelated discussions. Agreement alone is weak evidence of coordination.</p>
+        <div class="sources">
+          <a href="https://doi.org/10.1126/science.adz1697">Read the paper in <cite>Science</cite> <span aria-hidden="true">↗</span></a>
+          <a href="https://arxiv.org/abs/2506.06299">Free preprint <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Daniel Thilo Schroeder</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
