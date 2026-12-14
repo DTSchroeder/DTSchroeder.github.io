@@ -13,7 +13,7 @@ body { width: min(88%, 75rem); margin: 0 auto; }
 h1, h2, p { margin: 0; }
 a { color: var(--blue); text-underline-offset: .24em; }
 a:hover { color: #092d87; }
-a:focus-visible { outline: 3px solid var(--blue); outline-offset: 5px; }
+:is(a, button, summary):focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
 header, .byline, footer, .sources { display: flex; align-items: center; gap: 1rem; }
 header, footer { justify-content: space-between; padding: 1.6rem 0; }
 header, section { border-bottom: 1px solid var(--line); }
@@ -48,11 +48,39 @@ h1 em { color: var(--blue); letter-spacing: -.04em; }
   text-decoration: none;
 }
 .watch:hover { background: #10379b; color: white; }
+#talk-privacy {
+  max-width: 29rem;
+  margin-top: 1.25rem;
+  font-size: .9rem;
+  color: #40516b;
+}
+#talk-privacy .choices { display: inline-flex; gap: .5rem; margin: .65rem .75rem 0 0; }
+#talk-privacy button {
+  min-width: 5.5rem;
+  padding: .5rem .8rem;
+  border-radius: .4rem;
+  border: 1px solid #8491a5;
+  font: inherit;
+  font-weight: 600;
+  color: var(--ink);
+  background: transparent;
+  cursor: pointer;
+}
+#talk-privacy button:hover { border-color: var(--blue); color: var(--blue); }
+#talk-privacy details { display: inline-block; }
+#talk-privacy details[open] { display: block; }
+#talk-privacy summary { color: var(--blue); cursor: pointer; padding: .5rem 0; }
+#talk-privacy details p + p { margin-top: .55rem; }
 .portrait { display: block; width: 100%; color: var(--blue); }
 #research { grid-template-columns: 41% 55%; justify-content: space-between; align-items: start; }
 h2 { font-size: clamp(2.3rem, 4.4vw, 3.9rem); letter-spacing: -.04em; line-height: 1.04; margin-top: .4em; max-width: 8em; }
 .story p + p { margin-top: 1em; }
 .sources { flex-wrap: wrap; gap: .8rem 2rem; margin-top: 1.5rem; font-size: 1rem; }
+@media (min-width: 52.01rem) and (max-height: 50rem) {
+  header { padding: 1rem 0; }
+  .intro { padding: 1.7rem 0; }
+  .lead { margin: .85rem 0 1.25rem; }
+}
 @media (max-width: 52rem) {
   body { width: min(89%, 35rem); }
   header, footer { padding: 1.2rem 0; }

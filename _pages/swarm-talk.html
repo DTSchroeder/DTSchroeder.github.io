@@ -16,6 +16,7 @@ analytics: false
   <title>{{ page.title | escape }} — {{ site.title | escape }}</title>
   <link rel="icon" href="{{ '/images/favicon-32x32.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/swarm-talk.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/swarm-talk.js' | relative_url }}"></script>
 </head>
 <body>
   <header id="top">
@@ -40,6 +41,19 @@ analytics: false
           <svg viewBox="0 0 16 18" width="14" height="16" aria-hidden="true"><path d="M1 1v16l14-8Z" fill="currentColor"/></svg>
           Watch the talk on YouTube
         </a>
+        <aside id="talk-privacy" aria-label="Optional analytics" hidden>
+          <p id="analytics-question">May I use Google Analytics cookies to count visits and Watch clicks on this page? You can watch either way.</p>
+          <p id="analytics-status" role="status"></p>
+          <div class="choices">
+            <button type="button" id="allow-analytics">Allow</button>
+            <button type="button" id="decline-analytics">Decline</button>
+          </div>
+          <details>
+            <summary>Privacy details</summary>
+            <p>If you allow it, Google Analytics receives a browser identifier, device information, the campaign source and activity on this page, including link clicks. I use these data to see how visitors find the talk. Ad personalization is off.</p>
+            <p>This page remembers your choice for seven days. Analytics cookies last up to seven days. You can withdraw here at any time to stop future measurement and clear those cookies. <a href="https://policies.google.com/technologies/partner-sites" rel="noreferrer">How Google uses data</a></p>
+          </details>
+        </aside>
       </div>
       {% include swarm-portrait.svg %}
     </section>
