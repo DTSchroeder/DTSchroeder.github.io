@@ -26,14 +26,15 @@ header a { color: inherit; text-decoration: none; }
 header a span { margin-left: .25rem; color: var(--blue); }
 header a:hover { text-decoration: underline; }
 section { display: grid; align-items: center; padding: clamp(3rem, 5vw, 5rem) 0; }
-.intro { grid-template-columns: 49% 51%; }
+.intro { grid-template-columns: 49% 47%; justify-content: space-between; padding: clamp(2rem, 3.6vw, 3.5rem) 0; }
+.intro-copy { align-self: end; }
 .kicker { color: var(--blue); font-size: .8rem; font-weight: 650; letter-spacing: .115em; text-transform: uppercase; }
 .intro .kicker { font-size: .93rem; text-transform: none; letter-spacing: .03em; }
 .kicker span { margin: 0 .5rem; font-weight: 400; }
 h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
 h1 { font-size: clamp(3.6rem, 7.5vw, 6.4rem); line-height: .99; letter-spacing: -.05em; word-spacing: .035em; margin: .23em 0; }
 h1 em { color: var(--blue); letter-spacing: -.04em; }
-.subtitle { font-size: clamp(1.25rem, 2.05vw, 1.78rem); font-weight: 600; line-height: 1.23; letter-spacing: -.035em; }
+.subtitle { font-size: clamp(1.25rem, 2.05vw, 1.78rem); font-weight: 600; line-height: 1.23; letter-spacing: -.035em; text-wrap: balance; }
 .lead, .story { font-size: clamp(1.05rem, 1.38vw, 1.19rem); color: #354158; line-height: 1.58; }
 .lead { max-width: 27em; margin: 1.05rem 0 1.8rem; }
 .watch {
@@ -48,7 +49,19 @@ h1 em { color: var(--blue); letter-spacing: -.04em; }
   text-decoration: none;
 }
 .watch:hover { background: #10379b; color: white; }
+.feature { grid-column: 2; grid-row: 1 / span 2; }
+.portrait { display: block; width: 86%; margin: 0 auto 1rem; color: var(--blue); }
+.paper { max-width: 29rem; margin: auto; }
+.journal { display: flex; align-items: center; gap: .8rem; }
+.journal cite { color: var(--blue); font: bold italic 1.4rem Georgia, serif; letter-spacing: -.035em; }
+.journal::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.journal time { order: 1; }
+.journal time, .authors { color: #4c5668; font-size: .94rem; }
+.paper h2 { font-size: clamp(1.7rem, 2.65vw, 2.25rem); line-height: 1.08; margin: .35em 0; letter-spacing: -.025em; text-wrap: balance; }
+.sources { flex-wrap: wrap; gap: .35rem 1.6rem; margin-top: .55rem; }
+.sources a { padding: .36rem 0; }
 #talk-privacy {
+  align-self: start;
   max-width: 29rem;
   margin-top: 1.25rem;
   font-size: .9rem;
@@ -71,14 +84,13 @@ h1 em { color: var(--blue); letter-spacing: -.04em; }
 #talk-privacy details[open] { display: block; }
 #talk-privacy summary { color: var(--blue); cursor: pointer; padding: .5rem 0; }
 #talk-privacy details p + p { margin-top: .55rem; }
-.portrait { display: block; width: 100%; color: var(--blue); }
 #research { grid-template-columns: 41% 55%; justify-content: space-between; align-items: start; }
-h2 { font-size: clamp(2.3rem, 4.4vw, 3.9rem); letter-spacing: -.04em; line-height: 1.04; margin-top: .4em; max-width: 8em; }
+#research h2 { font-size: clamp(2.3rem, 4.4vw, 3.9rem); letter-spacing: -.04em; line-height: 1.04; margin-top: .4em; max-width: 8em; }
 .story p + p { margin-top: 1em; }
-.sources { flex-wrap: wrap; gap: .8rem 2rem; margin-top: 1.5rem; font-size: 1rem; }
 @media (min-width: 52.01rem) and (max-height: 50rem) {
   header { padding: 1rem 0; }
-  .intro { padding: 1.7rem 0; }
+  .intro { padding: 1.6rem 0; }
+  .portrait { max-width: 26rem; }
   .lead { margin: .85rem 0 1.25rem; }
 }
 @media (max-width: 52rem) {
@@ -90,8 +102,11 @@ h2 { font-size: clamp(2.3rem, 4.4vw, 3.9rem); letter-spacing: -.04em; line-heigh
   h1 { font-size: clamp(3rem, 15.4vw, 5.6rem); }
   .subtitle { font-size: clamp(1.24rem, 5vw, 1.6rem); }
   .lead { margin: .9rem 0 1.35rem; }
-  .portrait { max-width: 26rem; justify-self: center; }
-  h2 { max-width: none; }
+  .feature { display: contents; }
+  .paper { width: 100%; max-width: none; }
+  .portrait { order: 1; max-width: 26rem; margin-bottom: 0; }
+  #talk-privacy { margin-top: 0; }
+  #research h2 { max-width: none; }
   footer { flex-direction: column; align-items: start; gap: .2rem; }
 }
 @media (max-width: 30rem) {
@@ -102,4 +117,9 @@ h2 { font-size: clamp(2.3rem, 4.4vw, 3.9rem); letter-spacing: -.04em; line-heigh
   .byline span, footer { font-size: .82rem; }
   .kicker { font-size: .72rem; }
   .watch { width: 100%; justify-content: center; padding: .92rem .5rem; font-size: .97rem; gap: .65rem; }
+}
+@media (max-width: 30rem) and (max-height: 44rem) {
+  header { padding: .8rem 0; }
+  .intro { padding-top: 1.15rem; gap: 1.2rem; }
+  .lead { margin: .75rem 0 1rem; }
 }
