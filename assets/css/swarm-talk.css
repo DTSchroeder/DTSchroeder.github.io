@@ -13,7 +13,7 @@ body { width: min(88%, 75rem); margin: 0 auto; }
 h1, h2, p { margin: 0; }
 a { color: var(--blue); text-underline-offset: .24em; }
 a:hover { color: #092d87; }
-:is(a, button, summary):focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+a:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
 header, .byline, footer, .sources { display: flex; align-items: center; gap: 1rem; }
 header, footer { justify-content: space-between; padding: 1.6rem 0; }
 header, section { border-bottom: 1px solid var(--line); }
@@ -27,7 +27,6 @@ header a span { margin-left: .25rem; color: var(--blue); }
 header a:hover { text-decoration: underline; }
 section { display: grid; align-items: center; padding: clamp(3rem, 5vw, 5rem) 0; }
 .intro { grid-template-columns: 49% 47%; justify-content: space-between; padding: clamp(2rem, 3.6vw, 3.5rem) 0; }
-.intro-copy { align-self: end; }
 .kicker { color: var(--blue); font-size: .8rem; font-weight: 650; letter-spacing: .115em; text-transform: uppercase; }
 .intro .kicker { font-size: .93rem; text-transform: none; letter-spacing: .03em; }
 .kicker span { margin: 0 .5rem; font-weight: 400; }
@@ -49,7 +48,6 @@ h1 em { color: var(--blue); letter-spacing: -.04em; }
   text-decoration: none;
 }
 .watch:hover { background: #10379b; color: white; }
-.feature { grid-column: 2; grid-row: 1 / span 2; }
 .portrait { display: block; width: 86%; margin: 0 auto 1rem; color: var(--blue); }
 .paper { max-width: 29rem; margin: auto; }
 .journal { display: flex; align-items: center; gap: .8rem; }
@@ -60,30 +58,6 @@ h1 em { color: var(--blue); letter-spacing: -.04em; }
 .paper h2 { font-size: clamp(1.7rem, 2.65vw, 2.25rem); line-height: 1.08; margin: .35em 0; letter-spacing: -.025em; text-wrap: balance; }
 .sources { flex-wrap: wrap; gap: .35rem 1.6rem; margin-top: .55rem; }
 .sources a { padding: .36rem 0; }
-#talk-privacy {
-  align-self: start;
-  max-width: 29rem;
-  margin-top: 1.25rem;
-  font-size: .9rem;
-  color: #40516b;
-}
-#talk-privacy .choices { display: inline-flex; gap: .5rem; margin: .65rem .75rem 0 0; }
-#talk-privacy button {
-  min-width: 5.5rem;
-  padding: .5rem .8rem;
-  border-radius: .4rem;
-  border: 1px solid #8491a5;
-  font: inherit;
-  font-weight: 600;
-  color: var(--ink);
-  background: transparent;
-  cursor: pointer;
-}
-#talk-privacy button:hover { border-color: var(--blue); color: var(--blue); }
-#talk-privacy details { display: inline-block; }
-#talk-privacy details[open] { display: block; }
-#talk-privacy summary { color: var(--blue); cursor: pointer; padding: .5rem 0; }
-#talk-privacy details p + p { margin-top: .55rem; }
 #research { grid-template-columns: 41% 55%; justify-content: space-between; align-items: start; }
 #research h2 { font-size: clamp(2.3rem, 4.4vw, 3.9rem); letter-spacing: -.04em; line-height: 1.04; margin-top: .4em; max-width: 8em; }
 .story p + p { margin-top: 1em; }
@@ -105,7 +79,6 @@ h1 em { color: var(--blue); letter-spacing: -.04em; }
   .feature { display: contents; }
   .paper { width: 100%; max-width: none; }
   .portrait { order: 1; max-width: 26rem; margin-bottom: 0; }
-  #talk-privacy { margin-top: 0; }
   #research h2 { max-width: none; }
   footer { flex-direction: column; align-items: start; gap: .2rem; }
 }
